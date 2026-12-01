@@ -472,6 +472,7 @@
     "numOccasions": 1,
     "dayAndTimeInfo": "Söndag 10:30-12:00",
     "buttonText": "Anmäl dig här",
+    "soldOut": true,
     "price": 150,
     "image": {
       "src": "/images/danceclass/sensual-heels-christmas-edition-6-december-2026.webp",
