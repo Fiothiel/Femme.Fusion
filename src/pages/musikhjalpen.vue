@@ -33,19 +33,11 @@
 
     <section class="campaign__section">
       <h2>Därför samlar vi in</h2>
+      <p>Flera av oss har egen erfarenhet av psykisk ohälsa, så årets tema berör oss personligen.</p>
       <p>
         Pengarna som samlas in kan bland annat bidra till samtalsstöd och trygga platser
         för människor som lever i krig och kris.
       </p>
-      <figure class="testimonials__item testimonials__item--long testimonials__item--compact campaign__quote">
-        <blockquote class="testimonials__quote">
-          Jag har ungefär tio år av ätstörningar i bagaget. För mig gjorde dagvården i
-          Linköping stor skillnad, även om det tog tid och mer än ett försök. Jag vet vad
-          det har betytt för mig att få stöd. Det är en av anledningarna till att jag
-          vill vara med och samla in i år.
-        </blockquote>
-        <figcaption class="testimonials__from">Kristina</figcaption>
-      </figure>
       <p>Tack för att du bidrar eller delar vår bössa vidare.</p>
     </section>
 
@@ -170,10 +162,6 @@ applyPageSeo({
   &__section {
     width: min(100%, 70rem);
     justify-self: center;
-  }
-
-  figure.campaign__quote {
-    margin-bottom: 1.6rem;
   }
 
   @media (max-width: 800px) {
