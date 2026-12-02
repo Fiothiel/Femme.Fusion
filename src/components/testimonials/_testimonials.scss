@@ -83,6 +83,22 @@
             }
         }
 
+        &--compact {
+            padding: clamp(2rem, 4vw, 3rem);
+            font-size: 1.8rem;
+
+            &::before {
+                top: clamp(0.8rem, 1.5vw, 1.4rem);
+                left: 1.5rem;
+                width: 5rem;
+                height: 5rem;
+            }
+
+            .testimonials__quote {
+                text-indent: 4.5rem;
+            }
+        }
+
     }
 
     &__from {

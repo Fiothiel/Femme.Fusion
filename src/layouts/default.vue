@@ -1,7 +1,7 @@
 <template>
   <div class="femme-fusion">
     <Header />
-    <Hero />
+    <Hero v-if="route.meta.showHero !== false" />
     <main class="femme-fusion__main" id="main">
       <NuxtPage/>
     </main>
@@ -13,4 +13,6 @@
 import Footer from '@/components/footer/Footer.vue';
 import Hero from '@/components/hero/Hero.vue';
 import Header from '@/components/header/Header.vue'
+
+const route = useRoute();
 </script>

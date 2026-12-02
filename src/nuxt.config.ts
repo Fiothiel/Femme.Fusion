@@ -31,7 +31,7 @@ const showUrls = (eventsData as any[])
   })
   .map((e) => `/show/${e.id}`);
 
-const extraUrls = ["/tidigare-kurser", ...workshopUrls, ...showUrls];
+const extraUrls = ["/tidigare-kurser", "/musikhjalpen", ...workshopUrls, ...showUrls];
   
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
