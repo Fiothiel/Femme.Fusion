@@ -61,7 +61,7 @@ applyPageSeo({
     title: "Dansklasser | Femme Fusion - dans för företag och privata grupper",
     description:
         "Boka dansklass med Femme Fusion. Välj mellan dansklass för företag eller privata tillfällen som möhippa och fest. Fokus på rörelseglädje, uttryck och energi.",
-    path: "/dansklasser",
+    path: "/dansklass",
     ogTitle: "Dansklasser | Femme Fusion",
     ogDescription:
         "Dansklasser för företag och privata grupper. Anpassat efter nivå, grupp och tillfälle.",
@@ -69,7 +69,7 @@ applyPageSeo({
     twitterDescription:
         "Boka dansklass för företag eller privat. Peppande, inkluderande och professionellt.",
     breadcrumbs: [
-        { name: "Dansklasser", path: "/dansklasser" },
+        { name: "Dansklasser", path: "/dansklass" },
     ],
 });
 </script>

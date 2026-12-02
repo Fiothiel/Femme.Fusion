@@ -1,10 +1,12 @@
 {
   "routes": [
-    { "route": "/bokning", "redirect": "/bokning/foretag/", "statusCode": 301 },
-
-    { "route": "/bokning/show", "redirect": "/bokning/foretag/show/", "statusCode": 301 },
-
-    { "route": "/bokning/dansklass", "redirect": "/bokning/privat/dansklass/", "statusCode": 301 },
+    { "route": "/bokning", "redirect": "/foretag", "statusCode": 301 },
+    { "route": "/bokning/show", "redirect": "/foretag/show", "statusCode": 301 },
+    { "route": "/bokning/dansklass", "redirect": "/privat/dansklass", "statusCode": 301 },
+    { "route": "/bokning/foretag", "redirect": "/foretag", "statusCode": 301 },
+    { "route": "/bokning/foretag/show", "redirect": "/foretag/show", "statusCode": 301 },
+    { "route": "/bokning/privat/dansklass", "redirect": "/privat/dansklass", "statusCode": 301 },
+    { "route": "/dansklasser", "redirect": "/dansklass", "statusCode": 301 },
 
     { "route": "/kalender", "redirect": "/kurser/", "statusCode": 301 },
 
