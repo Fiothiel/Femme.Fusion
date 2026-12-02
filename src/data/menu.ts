@@ -175,14 +175,14 @@ export const menuItems: MenuItem[] = [
     group: MenuGroup.FOOTER,
     showOnMobile: true,
   },
-/*   {
+  {
     id: "footer-musikhjalpen",
     label: "Musikhjälpen 2026",
     to: "/musikhjalpen",
     order: 75,
     group: MenuGroup.FOOTER,
     showOnMobile: true,
-  }, */
+  },
   {
     id: "footer-about",
     label: "Om oss",
